@@ -14,7 +14,6 @@ import org.springframework.data.jpa.repository.JpaRepository;
 public interface ApplicationsRepo  extends JpaRepository<Applications,Long> {
     
     
-    List<Applications> findApplicationsByUser_Id(Long id);
     Applications findApplicationsById(Long id);
     
 }

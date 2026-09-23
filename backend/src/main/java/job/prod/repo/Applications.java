@@ -1,16 +1,14 @@
 package job.prod.repo;
 
-import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
-import jakarta.persistence.FetchType;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
-import jakarta.persistence.JoinColumn;
-import jakarta.persistence.ManyToOne;
 import java.time.LocalDateTime;
 
+
+//Database table structure
 @Entity
 public class Applications {
     
@@ -35,11 +33,6 @@ public class Applications {
     
     @Column(nullable = true)
     private LocalDateTime interviewDate;
-    
-    @ManyToOne(fetch = FetchType.LAZY)
-    @JsonIgnore
-    @JoinColumn(name = "user_id")
-    private User user;
 
     public Long getId() {
         return id;
@@ -96,25 +89,16 @@ public class Applications {
         this.description = description;
     }
     
-    public User getUser() {
-        return user;
-    }
-
-    public void setUser(User user) {
-        this.user = user;
-    }
-    
     public Applications() {
         
     }
 
-    public Applications(String job, String position, String status, String description, LocalDateTime date, LocalDateTime interviewDate, User user) {
+    public Applications(String job, String position, String status, String description, LocalDateTime date, LocalDateTime interviewDate) {
         this.job = job;
         this.position = position;
         this.status = status;
         this.description = description;
         this.interviewDate = interviewDate;
         this.date = date;
-        this.user = user;
     }
 }

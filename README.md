@@ -2,7 +2,7 @@
 
 Monorepo for the job application tracker. The React app is in `frontend`. The Spring Boot API is in `backend`.
 
-Calendar and application tracking are unchanged. Stripe, Google login, and the resume AI tools are not part of this repo.
+Opens on the application tracker. No login. Stripe, Google login, and the resume AI tools are not part of this repo.
 
 ## Run
 

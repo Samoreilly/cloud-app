@@ -6,6 +6,8 @@ package job.prod.entity;
 
 import java.time.LocalDateTime;
 
+
+//DTO to match application structure sent from frontend
 public class ApplicationDTO {
     
     public String job;
@@ -14,6 +16,9 @@ public class ApplicationDTO {
     public String description;
     public LocalDateTime date;
     public LocalDateTime interviewDate;
+
+    public ApplicationDTO() {
+    }
     
     public String getJob() {
         return job;

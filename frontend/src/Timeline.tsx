@@ -130,22 +130,7 @@ const Timeline: React.FC<Props> = ({ currentStep, className = '' }) => {
             })
             .text(d => d.label);
 
-        circleGroups
-            .style('cursor', 'pointer')
-            .on('mouseover', function(event, d) {
-                d3.select(this).select('circle:last-child')
-                    .transition()
-                    .duration(200)
-                    .attr('r', 16)
-                    .attr('opacity', 0.8);
-            })
-            .on('mouseout', function(event, d) {
-                d3.select(this).select('circle:last-child')
-                    .transition()
-                    .duration(200)
-                    .attr('r', 14)
-                    .attr('opacity', 1);
-            });
+        circleGroups.style('cursor', 'default');
 
     }, [currentStep]);
 
