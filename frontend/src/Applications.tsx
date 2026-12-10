@@ -201,7 +201,7 @@ export default function TrackPage(){
         <>
             <div className="page">
                 <nav>
-                    <span className="brand">PathToHire</span>
+                    <span className="brand">PathToHireDemo</span>
                     <Link to="/track">Applications</Link>
                     <Link to="/calendar">Calendar</Link>
                 </nav>
